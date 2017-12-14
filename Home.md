@@ -1,3 +1,17 @@
+# Import Export Improvements
+
+The aim of this project is to provided improvements to the Import/Export functionality in the Magento core, (release version 2.3). Priority will be driven by community need and feedback. To join the discussion please contact https://github.com/dmanners or use the `#import-export` channel in the engcom slack.
+
+## Labels
+
+The key labels in this project will be:
+
+1. [`high priority`](https://github.com/magento-engcom/import-export-improvements/issues?q=is%3Aopen+is%3Aissue+label%3A%22high+priority%22): To highlight the high priority tasks,
+2. [`good first issue`](https://github.com/magento-engcom/import-export-improvements/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22): To highlight issues that might be good for first time contributors,
+3. [`nice to have`](https://github.com/magento-engcom/import-export-improvements/issues?q=is%3Aopen+is%3Aissue+label%3A%22nice+to+have%22): To highlight issues that are of lower priority,
+4. [`needs reevaluation`](https://github.com/magento-engcom/import-export-improvements/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+reevaluation%22): To highlight issues that need to be double checked on newer versions of Magento2,
+5. [`considered for back-porting`](https://github.com/magento-engcom/import-export-improvements/labels/considered%20for%20back-porting): To highlight issues that should be back-ported to older versions of Magento. This label will be added when picking up a task if we see it should be back-ported.
+
 ## Discuss this PR
 Ivan Chepurnyi created this PR at may 2017. It has some very good features in it. We should ask Ivan why development stopped and whats the current status. (https://github.com/magento/magento2/pull/9480)
 
