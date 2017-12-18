@@ -12,6 +12,9 @@ The key labels in this project will be:
 4. [`needs reevaluation`](https://github.com/magento-engcom/import-export-improvements/issues?q=is%3Aopen+is%3Aissue+label%3A%22needs+reevaluation%22): To highlight issues that need to be double checked on newer versions of Magento2,
 5. [`considered for back-porting`](https://github.com/magento-engcom/import-export-improvements/labels/considered%20for%20back-porting): To highlight issues that should be back-ported to older versions of Magento. This label will be added when picking up a task if we see it should be back-ported.
 
+## Issue board
+Issues on this project can be found in the [Phase 1 board](https://github.com/magento-engcom/import-export-improvements/projects/1). When thinking about taking an issue please communicate with the team about which issue to pick up or if someone else would like assistance with their current task.
+
 ## Discuss this PR
 Ivan Chepurnyi created this PR at may 2017. It has some very good features in it. We should ask Ivan why development stopped and whats the current status. (https://github.com/magento/magento2/pull/9480)
 
@@ -25,3 +28,5 @@ https://github.com/magento/magento2/labels/Import%2FExport
 * http://www.unirgy.com/products/urapidflow
 * https://github.com/Agence-DnD/PIMGento-2
 * https://github.com/firebearstudio/importexportfree
+
+To Join The project send an email to engcom@magento.com and we will add you to #import-export Slack Channel
