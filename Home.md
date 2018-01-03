@@ -16,7 +16,13 @@ The key labels in this project will be:
 Issues on this project can be found in the [Phase 1 board](https://github.com/magento-engcom/import-export-improvements/projects/1). When thinking about taking an issue please communicate with the team about which issue to pick up or if someone else would like assistance with their current task.
 
 ## Collaboration
-If you are interested in collaborating on an issue please comment on the issue that you would be interested in work on this task and assign the issue to yourself. Note that if this is your first issue you will need a github invitation to the project before you can assign issues, please let us know and we will send the invitation.
+Collaboration can come in multiple ways.
+
+1. Fixing issues,
+2. Code reviews,
+3. Issue reviews,
+
+If you are interested in fixing an issue please comment on the issue that you would be interested in work on this task and assign the issue to yourself. Note that if this is your first issue you will need a github invitation to the project before you can assign issues, please let us know and we will send the invitation.
 
 ## Discuss this PR
 Ivan Chepurnyi created this PR at may 2017. It has some very good features in it. We should ask Ivan why development stopped and whats the current status. (https://github.com/magento/magento2/pull/9480)
