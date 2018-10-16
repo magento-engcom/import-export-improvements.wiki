@@ -38,4 +38,4 @@ https://github.com/magento/magento2/labels/Import%2FExport
 * https://github.com/Agence-DnD/PIMGento-2
 * https://github.com/firebearstudio/importexportfree
 
-To Join The project send an email to engcom@magento.com and we will add you to #import-export Slack Channel
+To Join the project please register for our slack via http://tinyurl.com/engcom-slack and join our #import-export Slack Channel
